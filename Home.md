@@ -18,24 +18,25 @@ Para poder conseguir obtener árboles distintos el algoritmo utiliza una serie d
 ### Variables de ajuste
    _**Variables de ajuste para la rama**_
    1. **Tamaños**. Número de píxiles que podrán tener las ramas. Tiene dos variables:
-      * tamMaximo. _Tamaño máximo de la rama principal del árbol._
-      * tamMinimo. _Tamaño mínimo que puede tener una rama para poder ser representada._
+      * **tamMaximo**. _Tamaño máximo de la rama principal del árbol._
+      * **tamMinimo**. _Tamaño mínimo que puede tener una rama para poder ser representada._
 
    2. **Ramas**. Número de ramas que pueden nacer de otra. Tiene dos variables:
-      * numRamaxMax. _Número máximo de ramas que pueden nacer otra._
-      * numRamaxMin. _Número mínimo de ramas que pueden nacer otra._
+      * **numRamaxMax**. _Número máximo de ramas que pueden nacer otra._
+      * **numRamaxMin**. _Número mínimo de ramas que pueden nacer otra._
    3. **Ángulos**. Rotación que puede tener un rama respecto a la rama anterior. Tiene dos variables:
-      * anguloMax. _Ángulo de rotación máximo que puede tener una rama respecto a la enterior._
-      * anguloMin. _Ángulo de rotación mínimo que puede tener una rama respecto a la enterior._
+      * **anguloMax**. _Ángulo de rotación máximo que puede tener una rama respecto a la enterior._
+      * **anguloMin**. _Ángulo de rotación mínimo que puede tener una rama respecto a la enterior._
    4. **Proporción de tamaño**. Tamaño que puede tener una rama en función del tamaño de la rama anterior. Tiene dos variables:
-      * propTamMax. _Propoción máxima de tamaño que puede tener una rama respecto a la anterior._
-      * propTamMin. _Propoción mínima de tamaño que puede tener una rama respecto a la anterior._
+      * **propTamMax**. _Propoción máxima de tamaño que puede tener una rama respecto a la anterior._
+      * **propTamMin**. _Propoción mínima de tamaño que puede tener una rama respecto a la anterior._
    5. **Proporción de desplazamiento**. Desplazamiento que puede tener una rama sobre de la rama anterior. Tiene dos variables:
-      * propDespMax. _Proporción de desplazamiento máximo que puede tener una rama respecto a la anterior._
-      * propDespMin. _Proporción de desplazamiento mínimo que puede tener una rama respecto a la anterior._
+      * **propDespMax**. _Proporción de desplazamiento máximo que puede tener una rama respecto a la anterior._
+      * **propDespMin**. _Proporción de desplazamiento mínimo que puede tener una rama respecto a la anterior._
 
    _**Variables de ajuste para el árbol**_
 
-   6. **Tipo de balance**. El árbol puede tener dos tipos, _Automático_ y _Manual_. Para establecer **el modo automático la variable debe ser igual a 0**. Por otro lado, para establecer **el modo manual debe tener valor 1**. 
-En el modo automático el algoritmo crea ramas que puedan tener por dirección la izquierda o la derecha, pero no habrá más de un valor de diferencia entre ambas, es decir, siempre que haya un valor par de ramas habrá el mismo número en cada dirección. Si el valor es impar, una de las dos direcciones tendrá una rama más. En contraposición, en **el modo manual se estipulará un índice de peso(valor entre 0 y 1)** que indicará la probabilidad que tiene una rama de aparacer a izquierda o a derecha. Por ejemplo, si el índice tiene un valor de 0 todas las ramas serán hacía la izquierda. Si el vale 0.5, la probabilidad de una rama aparezca a izquirda o a derecha es la misma.
+   6. **Tipo de balance**. Este balance viene representado por la variable **tipoBalance**. El árbol puede tener dos tipos, _Automático_ y _Manual_. Para establecer **el modo automático la variable debe ser igual a 0**. Por otro lado, para establecer **el modo manual debe tener valor 1**. 
+En el modo automático el algoritmo crea ramas que puedan tener por dirección la izquierda o la derecha, pero no habrá más de un valor de diferencia entre ambas, es decir, siempre que haya un valor par de ramas habrá el mismo número en cada dirección. Si el valor es impar, una de las dos direcciones tendrá una rama más. En contraposición, en **el modo manual se estipulará un _índice de balance_(valor entre 0 y 1)** que indicará la probabilidad que tiene una rama de aparacer a izquierda o a derecha.
   
+   7. **Índice de balance**. **ESTA VARIABLE SOLO SE UTILIZA EN EL MODO DE BALANCE MANUAL**. Este índice de peso entre 0 y 1,  indica la probabilidad que tiene una rama de aparacer a izquierda o a derecha. Por ejemplo, si el índice tiene un valor de 0 todas las ramas serán hacía la izquierda. Si el vale 0.5, la probabilidad de una rama aparezca a izquirda o a derecha es la misma.
