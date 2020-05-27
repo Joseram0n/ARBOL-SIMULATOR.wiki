@@ -53,19 +53,19 @@ En el modo automático el algoritmo crea ramas que puedan tener por dirección l
    11. **Umbral de diferenciación entre Rama y Hoja**. El tipo de color viene representado por la variable **umbralRamaHoja**. Este umbral tiene un valor entre 0 y 1, que multiplicado por el grosorInicial determina el tamaño por el cúal, se hará la distinción entre una rama y una hoja. Esta distinción es necesaria para poder pintar cada tipo con un colo diferente.
 
     _**Colores del árbol**_
-   12. **Colores en escalas de grises**. Para pintar el árbol y las ramas en escala de grisis hay 4 variables, 2 para las ramas y otras 2 para las hojas. Para determinar el color se establecerá un tono de gris máximo y mínimo para que puedan tener tonos de distintos.
+   12. **Colores en escalas de grises**. Para pintar el árbol y las ramas en escala de grisis hay 4 variables, 2 para las ramas y otras 2 para las hojas. Para determinar el color se establecerá un tono de gris máximo y mínimo para que puedan tener tonos de distintos:
       * **colorMaxHojaI**. _Color de intensidad máximo de una hoja en escala de grises._
       * **colorMinHojaI**. _Color de intensidad mínimo de una hoja en escala de grises._
       * **colorMaxRamaI**. _Color de intensidad máximo de una rama en escala de grises._
       * **colorMinRamaI**. _Color de intensidad mínimo de una rama en escala de grises._
 
-   13. **Colores en RGB**. Para pintar el árbol y las ramas en RGB tenemos 12 variables, 6 para las ramas y otras 4 para las hojas. Para determinar el color se estrablecerá un tono para cada canal máximo y otro mínimo para que puedan tener tonos distintos.
-     ***colorMaxHojaR**. _Color de intensidad máximo de una hoja en el canal R._
-     ***colorMinHojaR**. _Color de intensidad mínimo de una hoja en el canal R._
-     ***colorMaxHojaG**. _Color de intensidad máximo de una hoja en el canal G._
-     ***colorMinHojaG**. _Color de intensidad mínimo de una hoja en el canal G._
-     ***colorMaxHojaB**. _Color de intensidad máximo de una hoja en el canal B._
-     ***colorMinHojaB**. _Color de intensidad mínimo de una hoja en el canal B._
+   13. **Colores en RGB**. Para pintar el árbol y las ramas en RGB tenemos 12 variables, 6 para las ramas y otras 4 para las hojas. Para determinar el color se estrablecerá un tono para cada canal máximo y otro mínimo para que puedan tener tonos distintos:
+     * **colorMaxHojaR**. _Color de intensidad máximo de una hoja en el canal R._
+     * **colorMinHojaR**. _Color de intensidad mínimo de una hoja en el canal R._
+     * **colorMaxHojaG**. _Color de intensidad máximo de una hoja en el canal G._
+     * **colorMinHojaG**. _Color de intensidad mínimo de una hoja en el canal G._
+     * **colorMaxHojaB**. _Color de intensidad máximo de una hoja en el canal B._
+     * **colorMinHojaB**. _Color de intensidad mínimo de una hoja en el canal B._
 
      * **colorMaxRamaR**. _Color de intensidad máximo de una rama en el canal R._
      * **colorMinRamaR**. _Color de intensidad mínimo de una rama en el canal R._
