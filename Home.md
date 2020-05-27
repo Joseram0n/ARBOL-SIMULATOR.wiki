@@ -40,3 +40,14 @@ Para poder conseguir obtener árboles distintos el algoritmo utiliza una serie d
 En el modo automático el algoritmo crea ramas que puedan tener por dirección la izquierda o la derecha, pero no habrá más de un valor de diferencia entre ambas, es decir, siempre que haya un valor par de ramas habrá el mismo número en cada dirección. Si el valor es impar, una de las dos direcciones tendrá una rama más. En contraposición, en **el modo manual se estipulará un _índice de balance_(valor entre 0 y 1)** que indicará la probabilidad que tiene una rama de aparacer a izquierda o a derecha.
   
    7. **Índice de balance**. **ESTA VARIABLE SOLO SE UTILIZA EN EL MODO DE BALANCE MANUAL**. Este índice de peso entre 0 y 1,  indica la probabilidad que tiene una rama de aparacer a izquierda o a derecha. Por ejemplo, si el índice tiene un valor de 0 todas las ramas serán hacía la izquierda. Si el vale 0.5, la probabilidad de una rama aparezca a izquirda o a derecha es la misma.
+
+   8. **Grosor inicial**. El grosor inicial viene representado por la variable **grosorInicial**. Representa el grosor que tendrá la primera rama.
+
+   9. **Índice de grosor**. El indice de grosor viene representado por la variable **indiceGrosor**. Este índice de peso entre 0 y 1,  indica la reducción de grosor que tendrán las ramas respecto a la anterior. Por ejemplo, si el índice tiene un valor de 0.5 (o 50%) el grosor que presentarán las siguientes ramas será la mitad que la rama anterior.
+
+
+   _**Variables de ajuste para el color**_
+
+   10. **Tipo de color**. El tipo de color viene representado por la variable **tipoColor**. Hay dos tipos de color, **escala de grises** o **RGB**. Para establecer **el modo escala de grises la variable debe ser igual a 0**. Por otro lado, para establecer **el modo RGB debe tener valor 1**. 
+
+   11. **Umbral de diferenciación entre Rama y Hoja**. El tipo de color viene representado por la variable **umbralRamaHoja**. Este umbral tiene un valor entre 0 y 1, que multiplicado por el grosorInicial determina el tamaño por el cúal, se hará la distinción entre una rama y una hoja. Esta distinción es necesaria para poder pintar cada tipo con un colo diferente.
