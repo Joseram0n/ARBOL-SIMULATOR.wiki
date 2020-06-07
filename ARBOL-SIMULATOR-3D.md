@@ -67,4 +67,4 @@ Debido a como processing maneja el código se ha repartido en los siguientes ske
 
 ![Ejemplo Árbol Random](https://i.imgur.com/FvghnI7.png)
 
-![Ejemplo Animado](https://i.imgur.com/wBcq1qA.png)
+![Ejemplo Animado](https://i.imgur.com/PWOgyte.gif)
