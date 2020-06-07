@@ -11,15 +11,29 @@ En el lado izquierdo encontraremos lo siguiente:
 
 - Nº Iteraciones: Indica cuantas veces se va ejecutar la sustitución de las reglas.
 - Longitud Inicial: Especifica en píxeles el largo inicial de las ramas/tronco.
-- Disminución Longitud: Indica cuanto se va ha conservar del largo en la siguiente iteración,rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
+- Disminución Longitud: Indica cuanto se va ha conservar del largo en la siguiente iteración, rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
 - Ángulo: Ángulo en grados con el que se efectuaran los movimientos de la tortuga.
 - Grosor Inicial: Especifica en píxeles el grosor inicial de las ramas/tronco.
-- Disminución Grosor: Indica cuanto se va ha conservar del grosor en la siguiente iteración,rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
+- Disminución Grosor: Indica cuanto se va ha conservar del grosor en la siguiente iteración, rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
 - Axioma: Cadena de caracteres iniciales.
 - Reglas: Conjunto de reglas para la generación del árbol mediante L-System, ejemplo:
-  "var_1" = "regla_1";
-  "var_2" = "regla_2";
-  "....." = ".......";.
+> "var_1" = "regla_1";   <br/> 
+> "var_2" = "regla_2";   <br/> 
+> "....." = ".......";.  <br/> 
+#### Alfabeto de reglas:
+* '**F**' -> Dibuja una seccion y avanza.
+* '**G**' -> Avanza una seccion sin dibujar.
+* '**+**' -> Gira hacia la derecha.
+* '**-**' -> Gira hacia la izquierda.
+* '**&**' -> Inclinar hacia atras.
+* '**^**' -> Inclinar hacia adelante.
+* '**\\**' -> Rotar izquierda.
+* '**/**' -> Rotar derecha.
+* '**[**' -> Guardar posición.
+* '**]**' -> Restaurar posición.
+* '**\***' -> Crear flor.
+
+#### Imagen Interfaz
 
 ![Menú Crear y Visualizar Árbol](https://i.imgur.com/J0bq7ki.png)
 
