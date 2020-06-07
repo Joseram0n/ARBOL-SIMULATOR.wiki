@@ -9,14 +9,14 @@ Una vez en el modo 3D veremos que aparecen nuevos elementos de interfaz y una vi
 En la parte derecha se **visualizaran** los arboles generados por el **L-System**, actualmente hay un árbol pre-cargado.
 En el lado izquierdo encontraremos lo siguiente:
 
-- Nº Iteraciones: Indica cuantas veces se va ejecutar la sustitución de las reglas.
-- Longitud Inicial: Especifica en píxeles el largo inicial de las ramas/tronco.
-- Disminución Longitud: Indica cuanto se va ha conservar del largo en la siguiente iteración, rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
-- Ángulo: Ángulo en grados con el que se efectuaran los movimientos de la tortuga.
-- Grosor Inicial: Especifica en píxeles el grosor inicial de las ramas/tronco.
-- Disminución Grosor: Indica cuanto se va ha conservar del grosor en la siguiente iteración, rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
-- Axioma: Cadena de caracteres iniciales.
-- Reglas: Conjunto de reglas para la generación del árbol mediante L-System, ejemplo:
+- **Nº Iteraciones**: Indica cuantas veces se va ejecutar la sustitución de las reglas.
+- **Longitud Inicial**: Especifica en píxeles el largo inicial de las ramas/tronco.
+- **Disminución Longitud**: Indica cuanto se va ha conservar del largo en la siguiente iteración, rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
+- **Ángulo**: Ángulo en grados con el que se efectuaran los movimientos de la tortuga.
+- **Grosor Inicial**: Especifica en píxeles el grosor inicial de las ramas/tronco.
+- **Disminución Grosor**: Indica cuanto se va ha conservar del grosor en la siguiente iteración, rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
+- **Axioma**: Cadena de caracteres iniciales.
+- **Reglas**: Conjunto de reglas para la generación del árbol mediante L-System, ejemplo:
 > "var_1" = "regla_1";   <br/> 
 > "var_2" = "regla_2";   <br/> 
 > "....." = ".......";   <br/> 
