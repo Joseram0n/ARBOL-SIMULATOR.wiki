@@ -19,7 +19,7 @@ En el lado izquierdo encontraremos lo siguiente:
 - Reglas: Conjunto de reglas para la generación del árbol mediante L-System, ejemplo:
 > "var_1" = "regla_1";   <br/> 
 > "var_2" = "regla_2";   <br/> 
-> "....." = ".......";.  <br/> 
+> "....." = ".......";   <br/> 
 #### Alfabeto de reglas:
 * '**F**' -> Dibuja una seccion y avanza.
 * '**G**' -> Avanza una seccion sin dibujar.
