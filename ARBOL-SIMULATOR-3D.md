@@ -16,7 +16,10 @@ En el lado izquierdo encontraremos lo siguiente:
 - Grosor Inicial: Especifica en píxeles el grosor inicial de las ramas/tronco.
 - Disminución Grosor: Indica cuanto se va ha conservar del grosor en la siguiente iteración,rango desde 1.0 (100%,todo) hasta 0.0 (0%,nada).
 - Axioma: Cadena de caracteres iniciales.
-- Reglas: Conjunto de reglas para la generación del árbol mediante L-System.
+- Reglas: Conjunto de reglas para la generación del árbol mediante L-System, ejemplo:
+  "var_1" = "regla_1";
+  "var_2" = "regla_2";
+  "....." = ".......";.
 
 ![Menú Crear y Visualizar Árbol](https://i.imgur.com/J0bq7ki.png)
 
