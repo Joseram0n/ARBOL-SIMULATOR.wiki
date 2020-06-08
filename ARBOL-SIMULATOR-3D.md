@@ -33,17 +33,23 @@ En el lado izquierdo encontraremos lo siguiente:
 * '**]**' -> Restaurar posición.
 * '**\***' -> Crear flor.
 
-#### Imagen Interfaz
+#### Imagen Interfaz 🖼️
 
 ![Menú Crear y Visualizar Árbol](https://i.imgur.com/J0bq7ki.png)
 
-## Atajos de teclado
+### Atajos de teclado ⌨️
 
 - Tecla **P**: Devuelve al menú principal.
 - Tecla **G**: Guarda el árbol 3D del LSystem en un archivo json. (OJO!!!, debido a un [bug](https://github.com/processing/processing/issues/3775) de Proccesing en la versión 3.X el dialogo se abre detrás del sketch)
 - Tecla **C**: Carga un árbol 3D desde un archivo json. (OJO!!! Necesita ajustes)
 - Tecla **M**: Activa/Desactiva musica. (Solo menú principal de momento, desactivado por defecto)
 - Tecla **E**: Alterna entre la visualización del árbol y el esqueleto del mismo.
+
+### Uso del ratón 🖱️
+
+- **Arrastrar con boton izquierdo**: Gira la vista de la camara.
+- **Doble click izquierdo**: Resetea la posición de la camara.
+
 ## Código y Sketches
 
 Debido a como processing maneja el código se ha repartido en los siguientes sketches:
