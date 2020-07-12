@@ -74,3 +74,11 @@ Debido a como processing maneja el código se ha repartido en los siguientes ske
 ![Ejemplo Árbol Random](https://i.imgur.com/FvghnI7.png)
 
 ![Ejemplo Animado](https://i.imgur.com/PWOgyte.gif)
+
+### Ejecución
+Para el correcto funcionamiento del proyecto haremos lo siguiente:
+1.- Descargar el proyecto completo
+2.- Descomprimir el proyecto
+3.- Cambiar el nombre de la carpeta por el nombre: ProyectoArbol
+4.- Entrar dentro de la carpeta y ejecutar el archivo ProyectoArbol(se abrirá Processing)
+5.- Ejecutar el proyecto pulsando el botón de play
