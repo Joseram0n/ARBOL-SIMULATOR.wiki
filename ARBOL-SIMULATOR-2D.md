@@ -79,4 +79,8 @@ _**Colores del árbol**_
 
 Para poder crear árboles se ha creado una clase llamada **Presets** donde almacenar todas las configuraciones de árboles deseadas. Los presets están dentro del método _**cargarPreset()**_. Para hacerlo de forma sencilla, puedes copiar y pegar cualquiera los ejemplos existentes (todas tienen asignado la variable que representan), y modificarlo a voluntad. En este método puedes configurar todos los variables de ajuste excepto las variables de colores RGB. Éstas están situadas en el método _cargarPresetsColores()_. Por último, es necesario que en la clase **Arbol2D** modifiqueis la variable _**selec**_ que se encuentra en el método **setup()**. La variable debe ser igual a la posición que ocupe vuestro árbol en la lista (si posicionáis las variables por delante del resto, tendréis que poner en la variable selec el valor 1).
 
+### Ejemplos
+
+https://www.dropbox.com/s/2870su02ten11zo/Blame%20wallpaper.jpg?dl=0
+
 
