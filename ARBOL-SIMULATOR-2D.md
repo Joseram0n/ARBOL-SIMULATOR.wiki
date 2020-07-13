@@ -81,6 +81,6 @@ Para poder crear árboles se ha creado una clase llamada **Presets** donde almac
 
 ### Ejemplos
 
-![Preset 2]([Imgur](https://i.imgur.com/FFAFSpB.png))
+![Preset 2](https://i.imgur.com/FFAFSpB.png)
 
 
