@@ -81,6 +81,6 @@ Para poder crear árboles se ha creado una clase llamada **Presets** donde almac
 
 ### Ejemplos
 
-![Preset Número 2]( https://www.dropbox.com/s/2870su02ten11zo/Blame%20wallpaper.jpg?dl=0)
+![Ejemplo 1](https://imgur.com/FFAFSpB)
 
 
