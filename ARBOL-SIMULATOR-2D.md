@@ -81,6 +81,19 @@ Para poder crear árboles se ha creado una clase llamada **Presets** donde almac
 
 ### Ejemplos
 
+## Preset 2 - Ejemplo 1
 ![Preset 2](https://i.imgur.com/FFAFSpB.png)
+
+## Preset 3 - Ejemplo 1
+![Preset 3 - Ejemplo 1](https://i.imgur.com/OzOWnkT.png)
+
+## Preset 3 - Ejemplo 2
+![Preset 3 - Ejemplo 2](https://i.imgur.com/xkIMn8G.png)
+
+## Preset 4 - Ejemplo 1
+![Preset 4 - Ejemplo 1](https://i.imgur.com/xwW3Ke7.png)
+
+## Preset 3 - Ejemplo 2
+![Preset 4 - Ejemplo 2](https://i.imgur.com/FLbgPvH.png)
 
 
